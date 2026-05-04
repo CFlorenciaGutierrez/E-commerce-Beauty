@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+body {
+  font-family: var(--font-be-vietnam), sans-serif;
+}
+
+.font-vietnam {
+  font-family: var(--font-be-vietnam);
+}
+
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
