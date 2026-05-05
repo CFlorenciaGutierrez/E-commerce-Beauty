@@ -8,7 +8,6 @@ import { Product } from "../entities/Product";
 
 export const AppDataSource = new DataSource({
   type: "postgres",
-  url: process.env.DATABASE_URL, 
   host: DB_HOST,
   port: DB_PORT,
   username: DB_USER,
@@ -20,7 +19,4 @@ export const AppDataSource = new DataSource({
   entities: [User, Credential, Order, Product, Category],
   subscribers: [],
   migrations: [],
-  ssl: {
-    rejectUnauthorized: false
-  }
 });
